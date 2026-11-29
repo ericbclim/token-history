@@ -1,26 +1,26 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-11-29T04:00:50Z",
+  "collectedAt": "2026-11-29T13:00:49Z",
   "date": "2026-11-29",
   "host": "oci-a",
   "sources": {
     "hermes": {
       "cacheCreation": 0,
-      "cacheRead": 195328,
+      "cacheRead": 473792,
       "costUSD": 0.0,
-      "input": 31143,
+      "input": 62992,
       "models": {
         "hy4flash-free": {
           "cacheCreation": 0,
-          "cacheRead": 195328,
+          "cacheRead": 473792,
           "costUSD": 0.0,
-          "input": 31143,
-          "output": 11677,
-          "total": 238148
+          "input": 62992,
+          "output": 24258,
+          "total": 561042
         }
       },
-      "output": 11677,
-      "total": 238148
+      "output": 24258,
+      "total": 561042
     }
   },
   "status": "partial",
