@@ -1,6 +1,6 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-12-05T13:00:50Z",
+  "collectedAt": "2026-12-05T16:30:50Z",
   "date": "2026-12-05",
   "host": "oci-a",
   "sources": {
@@ -23,6 +23,6 @@
       "total": 4449602
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Hong_Kong"
 }
