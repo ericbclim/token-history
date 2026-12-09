@@ -47,7 +47,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="tm" x="852" y="225.0" font-size="11" text-anchor="end">8.7%</text>
 <line class="grid" x1="28" y1="248" x2="852" y2="248"/>
 <text class="t2" x="28" y="239.0" font-size="12.5">hy4flash-free</text>
-<path class="s-hermes" d="M306.0,228.5 H341.6 A6.0,6.0 0 0 1 347.6,234.5 V235.5 A6.0,6.0 0 0 1 341.6,241.5 H306.0 A6.0,6.0 0 0 1 300.0,235.5 V234.5 A6.0,6.0 0 0 1 306.0,228.5 Z"/>
+<path class="s-hermes" d="M306.0,228.5 H341.7 A6.0,6.0 0 0 1 347.7,234.5 V235.5 A6.0,6.0 0 0 1 341.7,241.5 H306.0 A6.0,6.0 0 0 1 300.0,235.5 V234.5 A6.0,6.0 0 0 1 306.0,228.5 Z"/>
 <text class="tm" x="852" y="239.0" font-size="12" text-anchor="end">63M</text>
 <text class="tm" x="852" y="251.0" font-size="11" text-anchor="end">5.0%</text>
 <line class="grid" x1="28" y1="274" x2="852" y2="274"/>
@@ -106,5 +106,5 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="tm" x="852" y="525.0" font-size="12" text-anchor="end">4.6M</text>
 <text class="tm" x="852" y="537.0" font-size="11" text-anchor="end">0.4%</text>
 <text class="tm" x="28" y="552" font-size="11">+10 more models (7.1M tokens)</text>
-<text class="tm" x="28" y="562" font-size="10.5">Generated 2026-12-09 04:02 UTC</text>
+<text class="tm" x="28" y="562" font-size="10.5">Generated 2026-12-09 13:01 UTC</text>
 </svg>
