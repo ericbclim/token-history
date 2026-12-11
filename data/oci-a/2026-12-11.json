@@ -1,0 +1,28 @@
+{
+  "ccusageVersion": "20.1.3",
+  "collectedAt": "2026-12-11T04:00:50Z",
+  "date": "2026-12-11",
+  "host": "oci-a",
+  "sources": {
+    "hermes": {
+      "cacheCreation": 0,
+      "cacheRead": 191296,
+      "costUSD": 0.014108,
+      "input": 35844,
+      "models": {
+        "glm-5.3-flash": {
+          "cacheCreation": 0,
+          "cacheRead": 191296,
+          "costUSD": 0.014108,
+          "input": 35844,
+          "output": 5985,
+          "total": 233125
+        }
+      },
+      "output": 5985,
+      "total": 233125
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Hong_Kong"
+}
