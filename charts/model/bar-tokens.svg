@@ -18,7 +18,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </style>
 <rect class="bg" width="880" height="576"/>
 <text class="ts" x="28" y="32" font-size="20" font-style="italic">Tokens by model</text>
-<text class="t2" x="28" y="52" font-size="12">2026-05-24 – 2026-12-13 · 26 models · 1.3B tokens</text>
+<text class="t2" x="28" y="52" font-size="12">2026-05-24 – 2026-12-14 · 26 models · 1.3B tokens</text>
 <rect class="s-hermes" x="28" y="64" width="10" height="10" rx="2"/>
 <text class="t2" x="44" y="73" font-size="12">Hermes</text>
 <rect class="s-kilo" x="92" y="64" width="10" height="10" rx="2"/>
@@ -47,8 +47,8 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="tm" x="852" y="225.0" font-size="11" text-anchor="end">8.6%</text>
 <line class="grid" x1="28" y1="248" x2="852" y2="248"/>
 <text class="t2" x="28" y="239.0" font-size="12.5">hy4flash-free</text>
-<path class="s-hermes" d="M306.0,228.5 H343.4 A6.0,6.0 0 0 1 349.4,234.5 V235.5 A6.0,6.0 0 0 1 343.4,241.5 H306.0 A6.0,6.0 0 0 1 300.0,235.5 V234.5 A6.0,6.0 0 0 1 306.0,228.5 Z"/>
-<text class="tm" x="852" y="239.0" font-size="12" text-anchor="end">65M</text>
+<path class="s-hermes" d="M306.0,228.5 H343.7 A6.0,6.0 0 0 1 349.7,234.5 V235.5 A6.0,6.0 0 0 1 343.7,241.5 H306.0 A6.0,6.0 0 0 1 300.0,235.5 V234.5 A6.0,6.0 0 0 1 306.0,228.5 Z"/>
+<text class="tm" x="852" y="239.0" font-size="12" text-anchor="end">66M</text>
 <text class="tm" x="852" y="251.0" font-size="11" text-anchor="end">5.2%</text>
 <line class="grid" x1="28" y1="274" x2="852" y2="274"/>
 <text class="t2" x="28" y="265.0" font-size="12.5">glm-5.3-flash</text>
@@ -64,7 +64,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="t2" x="28" y="317.0" font-size="12.5">hy3</text>
 <path class="s-hermes" d="M306.0,306.5 H328.8 A6.0,6.0 0 0 1 334.8,312.5 V313.5 A6.0,6.0 0 0 1 328.8,319.5 H306.0 A6.0,6.0 0 0 1 300.0,313.5 V312.5 A6.0,6.0 0 0 1 306.0,306.5 Z"/>
 <text class="tm" x="852" y="317.0" font-size="12" text-anchor="end">46M</text>
-<text class="tm" x="852" y="329.0" font-size="11" text-anchor="end">3.7%</text>
+<text class="tm" x="852" y="329.0" font-size="11" text-anchor="end">3.6%</text>
 <line class="grid" x1="28" y1="352" x2="852" y2="352"/>
 <text class="t2" x="28" y="343.0" font-size="12.5">kimi-k3</text>
 <path class="s-kilo" d="M306.0,332.5 H311.9 A6.0,6.0 0 0 1 317.9,338.5 V339.5 A6.0,6.0 0 0 1 311.9,345.5 H306.0 A6.0,6.0 0 0 1 300.0,339.5 V338.5 A6.0,6.0 0 0 1 306.0,332.5 Z"/>
@@ -89,7 +89,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="t2" x="28" y="447.0" font-size="12.5">fast-model</text>
 <path class="s-hermes" d="M304.5,436.5 H304.5 A4.5,4.5 0 0 1 309.1,441.0 V445.0 A4.5,4.5 0 0 1 304.5,449.5 H304.5 A4.5,4.5 0 0 1 300.0,445.0 V441.0 A4.5,4.5 0 0 1 304.5,436.5 Z"/>
 <text class="tm" x="852" y="447.0" font-size="12" text-anchor="end">12M</text>
-<text class="tm" x="852" y="459.0" font-size="11" text-anchor="end">1.0%</text>
+<text class="tm" x="852" y="459.0" font-size="11" text-anchor="end">0.9%</text>
 <line class="grid" x1="28" y1="482" x2="852" y2="482"/>
 <text class="t2" x="28" y="473.0" font-size="12.5">qwen3.8-max</text>
 <path class="s-hermes" d="M303.0,462.5 H303.0 A3.0,3.0 0 0 1 306.0,465.5 V472.5 A3.0,3.0 0 0 1 303.0,475.5 H303.0 A3.0,3.0 0 0 1 300.0,472.5 V465.5 A3.0,3.0 0 0 1 303.0,462.5 Z"/>
@@ -106,5 +106,5 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="tm" x="852" y="525.0" font-size="12" text-anchor="end">4.6M</text>
 <text class="tm" x="852" y="537.0" font-size="11" text-anchor="end">0.4%</text>
 <text class="tm" x="28" y="552" font-size="11">+10 more models (7.1M tokens)</text>
-<text class="tm" x="28" y="562" font-size="10.5">Generated 2026-12-13 16:32 UTC</text>
+<text class="tm" x="28" y="562" font-size="10.5">Generated 2026-12-14 04:02 UTC</text>
 </svg>
