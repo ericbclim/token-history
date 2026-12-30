@@ -1,0 +1,28 @@
+{
+  "ccusageVersion": "20.1.7",
+  "collectedAt": "2026-12-30T04:00:49Z",
+  "date": "2026-12-30",
+  "host": "oci-a",
+  "sources": {
+    "hermes": {
+      "cacheCreation": 0,
+      "cacheRead": 296192,
+      "costUSD": 0.0,
+      "input": 45898,
+      "models": {
+        "hy4flash-free": {
+          "cacheCreation": 0,
+          "cacheRead": 296192,
+          "costUSD": 0.0,
+          "input": 45898,
+          "output": 11929,
+          "total": 354019
+        }
+      },
+      "output": 11929,
+      "total": 354019
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Hong_Kong"
+}
